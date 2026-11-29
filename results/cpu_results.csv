@@ -1,0 +1,5 @@
+environment,condition,trials_seconds,median_seconds,change_vs_baseline_percent
+LXC,baseline,"2.741;2.709;2.749",2.741,
+LXC,attacker_contention,"3.802;3.589;3.516",3.589,30.9
+VM,baseline,"3.326;3.304;3.484",3.326,
+VM,attacker_contention,"3.557;3.616;3.442",3.557,6.94

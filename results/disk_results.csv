@@ -1,0 +1,9 @@
+environment,condition,operation,throughput_mb_per_s,change_vs_baseline_percent,cache_setting,notes
+LXC,baseline,flushed_write,411,,not_applicable,256 MB dd with fdatasync
+LXC,baseline,direct_read,479,,not_applicable,256 MB dd with iflag=direct
+LXC,attacker_contention,flushed_write,285,-30.7,not_applicable,Attacker repeatedly flushed 256 MB writes
+LXC,attacker_contention,direct_read,178,-62.8,not_applicable,Attacker repeatedly flushed 256 MB writes
+VM,baseline,flushed_write,2900,,cache=none,Guest-reported rate; unusually high
+VM,baseline,direct_read,10700,,cache=none,Guest-reported rate; unusually high
+VM,attacker_contention,flushed_write,3000,3.4,cache=none,No write degradation; difference not meaningful
+VM,attacker_contention,direct_read,9600,-10.3,cache=none,Guest-reported rate; unusually high

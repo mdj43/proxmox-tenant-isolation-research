@@ -1,0 +1,2 @@
+environment,condition,baseline_seconds,contention_trial_1_seconds,contention_trial_2_seconds,contention_mean_seconds,change_vs_baseline_percent,attacker_memory_mib,notes
+VM,guest_local_memory_pressure,0.094,0.097,0.095,0.096,2.13,1700,"Attacker VM reported about 1.9 GB used and 50 MB available; host retained substantial available RAM"
